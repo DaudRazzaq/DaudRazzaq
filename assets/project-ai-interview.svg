@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 490 232" width="490" height="232" role="img" aria-label="AI Interview Facilitator: Mock-interview agent: Gemini writes the questions, Whisper transcribes answers, MediaPipe reads expressions. Around 95% recognition accuracy.">
+<title>AI Interview Facilitator: Mock-interview agent: Gemini writes the questions, Whisper transcribes answers, MediaPipe reads expressions. Around 95% recognition accuracy.</title>
+<style>
+  .s{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif} .m{font-family:ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace}
+  @media (prefers-reduced-motion: reduce){ *{animation:none!important} }
+
+  .halo{animation:live 2.2s ease-in-out infinite}
+  @keyframes live{0%,100%{opacity:1}50%{opacity:.35}}
+</style>
+<defs>
+  <linearGradient id="acc" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#00ff99"/><stop offset="1" stop-color="#00d4ff"/></linearGradient>
+  <radialGradient id="glow"><stop offset="0" stop-color="#8b5cf6" stop-opacity=".16"/><stop offset="1" stop-color="#8b5cf6" stop-opacity="0"/></radialGradient><clipPath id="c"><rect width="490" height="232" rx="18"/></clipPath>
+</defs>
+<g clip-path="url(#c)">
+<rect x=".5" y=".5" width="489" height="231" rx="18" fill="#101016" stroke="#26262f"/>
+<circle cx="470" cy="20" r="150" fill="url(#glow)"/>
+<rect x="24" y="0" width="56" height="3" rx="1.5" fill="#8b5cf6"/>
+<text x="24" y="40" class="m" font-size="11" font-weight="600" fill="#8b5cf6" text-anchor="start" textLength="171.6" >AI · COMPUTER VISION + LLM</text>
+<text x="24" y="76" class="s" font-size="23" font-weight="700" fill="#f5f5f7" text-anchor="start" >AI Interview Facilitator</text>
+<text x="24" y="106.0" class="s" font-size="14.5" font-weight="400" fill="#a1a1aa" text-anchor="start" >Mock-interview agent: Gemini writes the questions,</text><text x="24" y="127.5" class="s" font-size="14.5" font-weight="400" fill="#a1a1aa" text-anchor="start" >Whisper transcribes answers, MediaPipe reads</text><text x="24" y="149.0" class="s" font-size="14.5" font-weight="400" fill="#a1a1aa" text-anchor="start" >expressions. Around 95% recognition accuracy.</text><rect x="24" y="180" width="63.4" height="27" rx="13.5" fill="#15151c" stroke="#26262f"/><text x="35" y="197.64" class="m" font-size="11.5" font-weight="500" fill="#d4d4d8" text-anchor="start" textLength="41.4" >Python</text><rect x="94.4" y="180" width="63.4" height="27" rx="13.5" fill="#15151c" stroke="#26262f"/><text x="105.4" y="197.64" class="m" font-size="11.5" font-weight="500" fill="#d4d4d8" text-anchor="start" textLength="41.4" >Gemini</text><rect x="164.8" y="180" width="70.3" height="27" rx="13.5" fill="#15151c" stroke="#26262f"/><text x="175.8" y="197.64" class="m" font-size="11.5" font-weight="500" fill="#d4d4d8" text-anchor="start" textLength="48.3" >Whisper</text><rect x="242.10000000000002" y="180" width="70.3" height="27" rx="13.5" fill="#15151c" stroke="#26262f"/><text x="253.10000000000002" y="197.64" class="m" font-size="11.5" font-weight="500" fill="#d4d4d8" text-anchor="start" textLength="48.3" >PyTorch</text><text x="373.0" y="197.3" class="m" font-size="10.5" font-weight="600" fill="#a1a1aa" text-anchor="start" textLength="63.0" >CASE STUDY</text><g transform="translate(446 184) scale(.8)" fill="none" stroke="#a1a1aa" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M9 7h8v8"/></g></g>
+</svg>

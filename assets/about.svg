@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 232" width="1000" height="232" role="img" aria-label="What I do: full stack web products, React Native mobile apps, and AI and ML features.">
+<title>What I do: full stack web products, React Native mobile apps, and AI and ML features.</title>
+<style>
+  .s{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif} .m{font-family:ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace}
+  @media (prefers-reduced-motion: reduce){ *{animation:none!important} }
+</style>
+<defs>
+  <linearGradient id="acc" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#00ff99"/><stop offset="1" stop-color="#00d4ff"/></linearGradient>
+  
+</defs>
+
+<rect x="0.5" y=".5" width="319" height="231" rx="18" fill="#101016" stroke="#26262f"/>
+<rect x="24" y="0" width="64" height="3" rx="1.5" fill="#00ff99"/>
+<rect x="24" y="26" width="46" height="46" rx="12" fill="#00ff99" fill-opacity=".12"/>
+<g transform="translate(35 37)" fill="none" stroke="#00ff99" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="m12 3 9.5 5L12 13 2.5 8 12 3Z"/><path d="m2.5 12 9.5 5 9.5-5M2.5 16l9.5 5 9.5-5"/></g>
+<text x="84" y="57" class="s" font-size="22" font-weight="700" fill="#f5f5f7" text-anchor="start" >Full Stack</text>
+<text x="24" y="106" class="s" font-size="15.5" font-weight="400" fill="#a1a1aa" text-anchor="start" >Web products end to end: React and</text><text x="24" y="129" class="s" font-size="15.5" font-weight="400" fill="#a1a1aa" text-anchor="start" >Next.js on NestJS, Django and</text><text x="24" y="152" class="s" font-size="15.5" font-weight="400" fill="#a1a1aa" text-anchor="start" >FastAPI APIs, with PostgreSQL.</text><text x="24" y="204" class="m" font-size="12" font-weight="500" fill="#00ff99" text-anchor="start" textLength="194.4" >Next.js · NestJS · Postgres</text>
+<rect x="340.5" y=".5" width="319" height="231" rx="18" fill="#101016" stroke="#26262f"/>
+<rect x="364" y="0" width="64" height="3" rx="1.5" fill="#00d4ff"/>
+<rect x="364" y="26" width="46" height="46" rx="12" fill="#00d4ff" fill-opacity=".12"/>
+<g transform="translate(375 37)" fill="none" stroke="#00d4ff" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="7" y="2.5" width="10" height="19" rx="2.6"/><path d="M11 18h2"/></g>
+<text x="424" y="57" class="s" font-size="22" font-weight="700" fill="#f5f5f7" text-anchor="start" >Mobile</text>
+<text x="364" y="106" class="s" font-size="15.5" font-weight="400" fill="#a1a1aa" text-anchor="start" >React Native apps for iOS and</text><text x="364" y="129" class="s" font-size="15.5" font-weight="400" fill="#a1a1aa" text-anchor="start" >Android, from native modules to</text><text x="364" y="152" class="s" font-size="15.5" font-weight="400" fill="#a1a1aa" text-anchor="start" >App Store and Play releases.</text><text x="364" y="204" class="m" font-size="12" font-weight="500" fill="#00d4ff" text-anchor="start" textLength="208.8" >React Native · Kotlin · Swift</text>
+<rect x="680.5" y=".5" width="319" height="231" rx="18" fill="#101016" stroke="#26262f"/>
+<rect x="704" y="0" width="64" height="3" rx="1.5" fill="#8b5cf6"/>
+<rect x="704" y="26" width="46" height="46" rx="12" fill="#8b5cf6" fill-opacity=".12"/>
+<g transform="translate(715 37)" fill="none" stroke="#8b5cf6" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="m11 3 1.9 5.1L18 10l-5.1 1.9L11 17l-1.9-5.1L4 10l5.1-1.9L11 3Z"/><path d="M19 15v5M16.5 17.5h5"/></g>
+<text x="764" y="57" class="s" font-size="22" font-weight="700" fill="#f5f5f7" text-anchor="start" >AI and ML</text>
+<text x="704" y="106" class="s" font-size="15.5" font-weight="400" fill="#a1a1aa" text-anchor="start" >AI agents, LLM features, speech</text><text x="704" y="129" class="s" font-size="15.5" font-weight="400" fill="#a1a1aa" text-anchor="start" >and vision, plus the data</text><text x="704" y="152" class="s" font-size="15.5" font-weight="400" fill="#a1a1aa" text-anchor="start" >pipelines and MLOps behind them.</text><text x="704" y="204" class="m" font-size="12" font-weight="500" fill="#8b5cf6" text-anchor="start" textLength="223.2" >Gemini · OpenAI · PyTorch · RAG</text>
+</svg>

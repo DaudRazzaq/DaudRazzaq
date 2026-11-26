@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 490 232" width="490" height="232" role="img" aria-label="Aureon Studio: Production Next.js site for a London interior architecture firm: structured data, Framer Motion and a 100/100 Lighthouse SEO score.">
+<title>Aureon Studio: Production Next.js site for a London interior architecture firm: structured data, Framer Motion and a 100/100 Lighthouse SEO score.</title>
+<style>
+  .s{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif} .m{font-family:ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace}
+  @media (prefers-reduced-motion: reduce){ *{animation:none!important} }
+
+  .halo{animation:live 2.2s ease-in-out infinite}
+  @keyframes live{0%,100%{opacity:1}50%{opacity:.35}}
+</style>
+<defs>
+  <linearGradient id="acc" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#00ff99"/><stop offset="1" stop-color="#00d4ff"/></linearGradient>
+  <radialGradient id="glow"><stop offset="0" stop-color="#00d4ff" stop-opacity=".16"/><stop offset="1" stop-color="#00d4ff" stop-opacity="0"/></radialGradient><clipPath id="c"><rect width="490" height="232" rx="18"/></clipPath>
+</defs>
+<g clip-path="url(#c)">
+<rect x=".5" y=".5" width="489" height="231" rx="18" fill="#101016" stroke="#26262f"/>
+<circle cx="470" cy="20" r="150" fill="url(#glow)"/>
+<rect x="24" y="0" width="56" height="3" rx="1.5" fill="#00d4ff"/>
+<text x="24" y="40" class="m" font-size="11" font-weight="600" fill="#00d4ff" text-anchor="start" textLength="171.6" >CLIENT WEBSITE · SEO FIRST</text>
+<text x="24" y="76" class="s" font-size="23" font-weight="700" fill="#f5f5f7" text-anchor="start" >Aureon Studio</text>
+<text x="24" y="106.0" class="s" font-size="14.5" font-weight="400" fill="#a1a1aa" text-anchor="start" >Production Next.js site for a London interior</text><text x="24" y="127.5" class="s" font-size="14.5" font-weight="400" fill="#a1a1aa" text-anchor="start" >architecture firm: structured data, Framer</text><text x="24" y="149.0" class="s" font-size="14.5" font-weight="400" fill="#a1a1aa" text-anchor="start" >Motion and a 100/100 Lighthouse SEO score.</text><rect x="24" y="180" width="70.3" height="27" rx="13.5" fill="#15151c" stroke="#26262f"/><text x="35" y="197.64" class="m" font-size="11.5" font-weight="500" fill="#d4d4d8" text-anchor="start" textLength="48.3" >Next.js</text><rect x="101.3" y="180" width="111.7" height="27" rx="13.5" fill="#15151c" stroke="#26262f"/><text x="112.3" y="197.64" class="m" font-size="11.5" font-weight="500" fill="#d4d4d8" text-anchor="start" textLength="89.7" >Framer Motion</text><rect x="220.0" y="180" width="63.4" height="27" rx="13.5" fill="#15151c" stroke="#26262f"/><text x="231.0" y="197.64" class="m" font-size="11.5" font-weight="500" fill="#d4d4d8" text-anchor="start" textLength="41.4" >Vercel</text><circle cx="423.8" cy="193.5" r="4" fill="#00ff99" class="halo"/><text x="434.8" y="197.3" class="m" font-size="10.5" font-weight="700" fill="#00ff99" text-anchor="start" textLength="25.2" >LIVE</text></g>
+</svg>

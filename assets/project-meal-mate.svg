@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 490 232" width="490" height="232" role="img" aria-label="Meal Mate: Snap a photo for instant meal identification and a nutrition breakdown, plus AI recipes from your pantry. Vision backend in FastAPI and PyTorch.">
+<title>Meal Mate: Snap a photo for instant meal identification and a nutrition breakdown, plus AI recipes from your pantry. Vision backend in FastAPI and PyTorch.</title>
+<style>
+  .s{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif} .m{font-family:ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace}
+  @media (prefers-reduced-motion: reduce){ *{animation:none!important} }
+
+  .halo{animation:live 2.2s ease-in-out infinite}
+  @keyframes live{0%,100%{opacity:1}50%{opacity:.35}}
+</style>
+<defs>
+  <linearGradient id="acc" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#00ff99"/><stop offset="1" stop-color="#00d4ff"/></linearGradient>
+  <radialGradient id="glow"><stop offset="0" stop-color="#ff5ea8" stop-opacity=".16"/><stop offset="1" stop-color="#ff5ea8" stop-opacity="0"/></radialGradient><clipPath id="c"><rect width="490" height="232" rx="18"/></clipPath>
+</defs>
+<g clip-path="url(#c)">
+<rect x=".5" y=".5" width="489" height="231" rx="18" fill="#101016" stroke="#26262f"/>
+<circle cx="470" cy="20" r="150" fill="url(#glow)"/>
+<rect x="24" y="0" width="56" height="3" rx="1.5" fill="#ff5ea8"/>
+<text x="24" y="40" class="m" font-size="11" font-weight="600" fill="#ff5ea8" text-anchor="start" textLength="151.8" >AI · VISION + NUTRITION</text>
+<text x="24" y="76" class="s" font-size="23" font-weight="700" fill="#f5f5f7" text-anchor="start" >Meal Mate</text>
+<text x="24" y="106.0" class="s" font-size="14.5" font-weight="400" fill="#a1a1aa" text-anchor="start" >Snap a photo for instant meal identification and</text><text x="24" y="127.5" class="s" font-size="14.5" font-weight="400" fill="#a1a1aa" text-anchor="start" >a nutrition breakdown, plus AI recipes from your</text><text x="24" y="149.0" class="s" font-size="14.5" font-weight="400" fill="#a1a1aa" text-anchor="start" >pantry. Vision backend in FastAPI and PyTorch.</text><rect x="24" y="180" width="104.8" height="27" rx="13.5" fill="#15151c" stroke="#26262f"/><text x="35" y="197.64" class="m" font-size="11.5" font-weight="500" fill="#d4d4d8" text-anchor="start" textLength="82.8" >React Native</text><rect x="135.8" y="180" width="70.3" height="27" rx="13.5" fill="#15151c" stroke="#26262f"/><text x="146.8" y="197.64" class="m" font-size="11.5" font-weight="500" fill="#d4d4d8" text-anchor="start" textLength="48.3" >FastAPI</text><rect x="213.10000000000002" y="180" width="70.3" height="27" rx="13.5" fill="#15151c" stroke="#26262f"/><text x="224.10000000000002" y="197.64" class="m" font-size="11.5" font-weight="500" fill="#d4d4d8" text-anchor="start" textLength="48.3" >PyTorch</text><text x="373.0" y="197.3" class="m" font-size="10.5" font-weight="600" fill="#a1a1aa" text-anchor="start" textLength="63.0" >CASE STUDY</text><g transform="translate(446 184) scale(.8)" fill="none" stroke="#a1a1aa" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M9 7h8v8"/></g></g>
+</svg>
